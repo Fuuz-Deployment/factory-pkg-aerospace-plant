@@ -5,7 +5,7 @@ simulator (`opcua-aerospace`), which is [Part 1, Factory Sim Aerospace Plant](ht
 
 An AS9100 aerostructures plant: composite cleanroom, autoclaves, 5-axis machining, C-scan, CMM, serialized traceability. Regulated, serialized manufacturing with first-article inspection and NCRs.
 
-The package adds 1 device, 18 device subscriptions, 3 data flows and 1 screen to your tenant, bound to the device gateway the
+The package adds 1 device, 4 data flows and 1 screen to your tenant, bound to the device gateway the
 [Factory Simulation Suite](https://marketplace.fuuz.com/apps/factory-simulation-suite) installs and pairs as `sims-gateway`.
 
 ## Install
@@ -17,7 +17,7 @@ The package adds 1 device, 18 device subscriptions, 3 data flows and 1 screen to
 3. Pair the gateway once: open http://localhost:5990, sign in with your Fuuz email, password and domain, pick your
    tenant, keep the suggested gateway user email and click **Create/Log in user**. It pairs as `sims-gateway`.
 4. Install this package into the same tenant from the Fuuz Marketplace, or import
-   [Plant Sim Aerospace Plant@1.1.2.fuuz](Plant%20Sim%20Aerospace%20Plant@1.1.2.fuuz) from this repo.
+   [Plant Sim Aerospace Plant@1.1.3.fuuz](Plant%20Sim%20Aerospace%20Plant@1.1.3.fuuz) from this repo.
 5. Give yourself the **Plant Simulators** role, then open **Aerospace Plant Dashboard**. The simulator's own page (from the launch panel) walks
    through the same steps under **Connect to Fuuz**.
 
@@ -26,9 +26,8 @@ The package adds 1 device, 18 device subscriptions, 3 data flows and 1 screen to
 - Devices: simsAerospaceOpcua
 - Screens: Plant Sim Aerospace Plant Dashboard
 - Routes: Aerospace Plant Dashboard
-- Data flows: simsDeviceDashboard, simsNativeSeed, simsAerospaceOpcuaLive
+- Data flows: simsDeviceDashboard, simsNativeSeed, simsAerospaceOpcuaLive, simsAerospaceSubscriptions
 - Roles: Plant Simulators
-- Device subscriptions: 18
 
-Version 1.1.2. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
+Version 1.1.3. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
 and training, not for production use.
